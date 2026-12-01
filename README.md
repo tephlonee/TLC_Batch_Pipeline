@@ -166,7 +166,4 @@ ORDER BY revenue DESC;
 
 Trip data is provided by the [NYC Taxi & Limousine Commission](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page) and is publicly available. This project is for educational and portfolio purposes.
 
-## Author
 
-**[Your Name]**: Data Engineer
-[LinkedIn](https://www.linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
